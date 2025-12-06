@@ -59,6 +59,7 @@ export default function AddItemScreen({ navigation }: any) {
       <View style={styles.cardContainer}>
         <TextInput
           style={styles.input}
+          placeholderTextColor={'#D8D8D8'}
           placeholder="Item name"
           value={name}
           onChangeText={setName}
@@ -88,6 +89,7 @@ export default function AddItemScreen({ navigation }: any) {
 
         <TextInput
           style={styles.input}
+          placeholderTextColor={'#D8D8D8'}
           placeholder="Price"
           keyboardType="numeric"
           value={price}
@@ -96,6 +98,7 @@ export default function AddItemScreen({ navigation }: any) {
 
         <TextInput
           style={styles.input}
+          placeholderTextColor={'#D8D8D8'}
           placeholder="Quantity"
           keyboardType="numeric"
           value={qty}
@@ -136,6 +139,7 @@ const styles = StyleSheet.create({
     padding: 12,
     borderRadius: 8,
     marginBottom: 15,
+    color: '#272424',
   },
   catBtn: {
     padding: 12,

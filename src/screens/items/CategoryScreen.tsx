@@ -61,6 +61,7 @@ export default function CategoryScreen({ navigation }: any) {
       <View style={styles.cardContainer}>
         <TextInput
           style={styles.input}
+          placeholderTextColor={'#D8D8D8'}
           placeholder="Category name"
           value={name}
           onChangeText={setName}
@@ -132,6 +133,7 @@ const styles = StyleSheet.create({
     padding: 12,
     borderRadius: 8,
     marginBottom: 15,
+    color: '#272424',
   },
   btn: {
     backgroundColor: '#198754',

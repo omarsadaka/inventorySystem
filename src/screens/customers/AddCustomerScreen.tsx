@@ -76,6 +76,7 @@ export default function AddCustomerScreen() {
         <Text style={styles.label}>Customer Name</Text>
         <TextInput
           value={name}
+          placeholderTextColor={'#D8D8D8'}
           onChangeText={setName}
           style={styles.input}
           placeholder="Enter name"
@@ -85,6 +86,7 @@ export default function AddCustomerScreen() {
         <TextInput
           value={phone}
           onChangeText={setPhone}
+          placeholderTextColor={'#D8D8D8'}
           style={styles.input}
           keyboardType="phone-pad"
           placeholder="01*********"
@@ -95,6 +97,7 @@ export default function AddCustomerScreen() {
         <TextInput
           value={email}
           onChangeText={setEmail}
+          placeholderTextColor={'#D8D8D8'}
           style={styles.input}
           placeholder="example@mail.com"
         />
@@ -130,6 +133,7 @@ const styles = StyleSheet.create({
     padding: 10,
     borderRadius: 8,
     marginTop: 6,
+    color: '#272424',
   },
   saveBtn: {
     marginTop: 20,

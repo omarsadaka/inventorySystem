@@ -80,6 +80,7 @@ export default function LoginScreen({ navigation }: any) {
         <Text style={styles.title}>System Login</Text>
         <TextInput
           placeholder="Email"
+          placeholderTextColor={'#D8D8D8'}
           style={styles.input}
           onChangeText={setEmail}
           autoCapitalize="none"
@@ -87,6 +88,7 @@ export default function LoginScreen({ navigation }: any) {
 
         <TextInput
           placeholder="Password"
+          placeholderTextColor={'#D8D8D8'}
           style={styles.input}
           onChangeText={setPassword}
           secureTextEntry
@@ -133,6 +135,7 @@ const styles = StyleSheet.create({
     marginBottom: 15,
     borderWidth: 1,
     borderColor: '#ddd',
+    color: '#272424',
   },
   button: {
     backgroundColor: '#00CEBC',

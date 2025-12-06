@@ -222,6 +222,7 @@ export default function CreateInvoiceScreen() {
           <View style={styles.rowInput}>
             <TextInput
               placeholder="Qty"
+              placeholderTextColor={'#D8D8D8'}
               value={qty}
               onChangeText={setQty}
               keyboardType="numeric"
@@ -229,6 +230,7 @@ export default function CreateInvoiceScreen() {
             />
             <TextInput
               placeholder="Price"
+              placeholderTextColor={'#D8D8D8'}
               value={price}
               onChangeText={setPrice}
               keyboardType="numeric"
@@ -310,6 +312,7 @@ const styles = StyleSheet.create({
     padding: 10,
     borderColor: '#ccc',
     borderRadius: 8,
+    color: '#272424',
   },
   addItem: {
     backgroundColor: '#1f75fe',
